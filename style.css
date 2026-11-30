@@ -52,7 +52,7 @@ section { scroll-margin-top: 56px; }
 /* Work category cards */
 .work { background-color: var(--dark); }
 .cards { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 4%; padding: 13% 4% 10%; }
-.thumbnail { position: relative; background: #b7b7b7; border-radius: 24px; aspect-ratio: 1.08; display: grid; place-items: center; margin-bottom: 25px; transition: transform .2s, box-shadow .2s;}
+.thumbnail { position: relative; background: #b7b7b7; border-radius: 24px; aspect-ratio: 1.08; display: grid; place-items: center; margin-bottom: 15px; transition: transform .2s, box-shadow .2s;}
 .thumbnail img { width: 72%; mix-blend-mode: normal; }
 .number { font-family:'Otomanopee One', sans-serif; block; color: var(--yellow); margin-top: 20px; font-size: 22px; }
 dl { margin: 0; }
